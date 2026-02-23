@@ -1,0 +1,29 @@
+.userinfo{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8px;
+}
+.user{
+    display: flex;
+    gap: 20px;
+    img{
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+}
+.user h2{
+    padding-top: 15px;
+}
+.icons{
+    margin-left:20px;
+    display: flex;
+    gap: 20px;
+    img{
+        width: 20px;
+        height: 20px;
+    }
+}

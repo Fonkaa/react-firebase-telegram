@@ -1,0 +1,118 @@
+.detail {
+  flex: 1;
+}
+
+.detail .user {
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #dddddd35;
+}
+
+.detail .user img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: -20px;
+}
+
+.detail .user h2 {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: -20px;
+}
+
+.detail .user p {
+  font-size: 10px;
+  font-weight: 300;
+  color: #a5a5a5;
+  margin-bottom: -20px;
+}
+
+.detail .info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detail .info .option .title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -20px;
+}
+
+.detail .info .option .title img {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(17, 25, 40, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.detail .info .option .title span {
+  font-size: 13px;
+}
+
+.detail .info .option .photos {
+  margin-top: 7px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail .info .option .photos .photoitem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.detail .info .option .photos .photoitem img {
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.detail .info .option .photos .photoitem span {
+  font-size: 12px;
+  position: relative;
+  top: -10px;
+  margin-left: 10px;
+}
+
+.detail .info .option .photos .photoitem .photodetail {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.detail button {
+  width: auto;
+  height: 35px;
+  background-color: rgba(230, 74, 105, 0.553);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: -10px;
+}
+
+.detail button:hover {
+  background-color: rgba(220, 20, 60, 0.796);
+  position: relative;
+}
+
+.detail button.logout {
+  margin-top: -6px;
+  padding: 10px;
+  background-color: #1a73e8;
+}
+
+.detail button.logout:hover {
+  background-color: #04405a;
+}
